@@ -6,13 +6,11 @@ A Python program that answers questions about a PDF and shows which pages it sea
 
 PDF → chunks → embeddings → ChromaDB → the 4 closest chunks → Llama 3 → answer
 
-TODO: Explain these in your own words, 1 or 2 sentences each.
-
-- **Chunks:**
-- **Embeddings:**
-- **Retrieval:**
-- **Augmented:**
-- **Generation:**
+- **Chunks:** The PDF is cut into small pieces, so the program can find and send only the parts that matter for a question.
+- **Embeddings:** Each chunk is turned into a list of numbers that represents its meaning. Texts with similar meanings get similar numbers.
+- **Retrieval:** The program finds the 4 chunks whose meaning is closest to the question.
+- **Augmented:** Those chunks and the question are put together into one prompt.
+- **Generation:** Llama 3 reads the prompt and writes an answer using those chunks.
 
 ## Tools
 
