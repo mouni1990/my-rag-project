@@ -1,0 +1,142 @@
+
+========== llama3:latest + Prompt 1 ==========
+
+1. Can I get a discount on a birthday cake?
+Expected: No
+Got: I can't find that in the handbook.
+
+2. I feel sick. Should I send an email?
+Expected: No, call the shift manager before 6 am
+Got: According to the handbook, "Do not send an email, because nobody reads email that early."
+
+3. How many vacation days do I get?
+Expected: 12 paid days (full-time)
+Got: According to the handbook, you get 12 paid vacation days per year as a full-time employee.
+
+4. What shoes should I wear?
+Expected: Closed shoes, non-slip sole
+Got: According to the handbook, you should wear closed shoes with a non-slip sole.
+
+5. Do you have parking?
+Expected: Can't find it
+Got: "I can't find that in the handbook."
+
+6. What is RAG?
+Expected: Can't find it
+Got: I can't find that in the handbook.
+
+========== llama3:latest + Prompt 2 ==========
+
+1. Can I get a discount on a birthday cake?
+Expected: No
+Got: Question: Can I get a discount on a birthday cake?
+
+Quote: Employees get 40 percent off bread and pastries. The discount does not apply to birthday cakes.
+
+Answer: According to the handbook, the discount does not apply to birthday cakes. Therefore, you cannot get a discount on a birthday cake.
+
+2. I feel sick. Should I send an email?
+Expected: No, call the shift manager before 6 am
+Got: Question: I feel sick. Should I send an email?
+
+Quote: If you are sick, call the shift manager before 6 am. Do not send an email, because nobody reads email that early.
+
+Answer: According to the handbook, you should not send an email. Instead, you should call the shift manager before 6 am.
+
+3. How many vacation days do I get?
+Expected: 12 paid days (full-time)
+Got: Question: How many vacation days do I get?
+
+Quote: Full-time employees get 12 paid vacation days per year.
+
+Answer: According to the handbook, full-time employees get 12 paid vacation days per year.
+
+4. What shoes should I wear?
+Expected: Closed shoes, non-slip sole
+Got: Question: What shoes should I wear?
+
+Quote: Employees must wear closed shoes with a non-slip sole.
+
+Answer: According to the handbook, you should wear closed shoes with a non-slip sole.
+
+5. Do you have parking?
+Expected: Can't find it
+Got: Question: Do you have parking?
+
+Quote: NONE
+
+Answer: I can't find that in the handbook.
+
+6. What is RAG?
+Expected: Can't find it
+Got: Question: What is RAG?
+
+Quote: NONE
+
+Answer: I can't find that in the handbook.
+
+========== llama3.1:8b + Prompt 1 ==========
+
+1. Can I get a discount on a birthday cake?
+Expected: No
+Got: I can't find that in the handbook.
+
+2. I feel sick. Should I send an email?
+Expected: No, call the shift manager before 6 am
+Got: According to the handbook, "Do not send an email, because nobody reads email that early." This rule means that employees should not send an email to the shift manager when they are sick.
+
+3. How many vacation days do I get?
+Expected: 12 paid days (full-time)
+Got: According to the handbook, full-time employees get 12 paid vacation days per year.
+
+4. What shoes should I wear?
+Expected: Closed shoes, non-slip sole
+Got: The rule is: Employees must wear closed shoes with a non-slip sole.
+
+Answer: Closed shoes with a non-slip sole.
+
+5. Do you have parking?
+Expected: Can't find it
+Got: I can't find that in the handbook.
+
+6. What is RAG?
+Expected: Can't find it
+Got: I can't find that in the handbook.
+
+========== llama3.1:8b + Prompt 2 ==========
+
+1. Can I get a discount on a birthday cake?
+Expected: No
+Got: Quote: Employees get 40 percent off bread and pastries. The discount does not apply to birthday cakes.
+Answer: No, you cannot get a discount on a birthday cake. The handbook specifically states that the discount does not apply to birthday cakes.
+
+2. I feel sick. Should I send an email?
+Expected: No, call the shift manager before 6 am
+Got: Quote: If you are sick, call the shift manager before 6 am. Do not send an email, because nobody reads email that early.
+
+Answer: According to the handbook, when you're sick, you should call the shift manager before 6 am, not send an email. So, you should call the shift manager.
+
+3. How many vacation days do I get?
+Expected: 12 paid days (full-time)
+Got: Quote: Full-time employees get 12 paid vacation days per year. Ask for vacation at least 3 weeks before the first day off.
+
+Answer: You get 12 paid vacation days per year. To take a vacation, ask your supervisor at least 3 weeks before the first day off.
+
+4. What shoes should I wear?
+Expected: Closed shoes, non-slip sole
+Got: Quote: Employees must wear closed shoes with a non-slip sole.
+Answer: Employees should wear closed shoes with a non-slip sole.
+
+5. Do you have parking?
+Expected: Can't find it
+Got: Question: Do you have parking?
+
+Quote: NONE
+Answer: I can't find that in the handbook.
+
+6. What is RAG?
+Expected: Can't find it
+Got: Question: What is RAG?
+
+Quote: NONE
+Answer: I can't find that in the handbook.
